@@ -1,0 +1,39 @@
+# .gitignore for Visual Studio C++
+
+# build
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+bld/
+bin/
+obj/
+Log/
+Logs/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.ipch
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.cachefile
+*.iobj
+*.ipdb
+*.pdb
+
+# compiled bin
+*.exe
+*.dll
+*.lib
+*.obj
+*.exp
+*.ilk
+
+# system
+.DS_Store
+Thumbs.db
